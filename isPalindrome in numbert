@@ -1,0 +1,8 @@
+class Solution:
+    def isPalindrome(self, x: int) -> bool:
+        x=str(x)
+        revers=x[::-1]
+        if x == revers:
+            return True
+        else:
+            return False
